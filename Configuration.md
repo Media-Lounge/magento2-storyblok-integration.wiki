@@ -27,6 +27,6 @@ The URL of your Magento 2 website, Storyblok will use this to load a preview of 
 
 ### Settings → General → Webhooks
 
-Make sure to set the following URL as both **Story published & unpublished** and **Datasource entry saved** `http://yourmagento.url/storyblok/cache/clean`.
+Make sure to set the following URL as both **Story published & unpublished** and **Datasource entry saved**: `http://yourmagento.url/storyblok/cache/clean`.
 
 > Under the hood Storyblok will make a `POST` request to your website and our module will use this to clear the cache for that specific Story ID, this is where the **Webhook Secret** setting is used so only requests coming from Storyblok are allowed to do this.
