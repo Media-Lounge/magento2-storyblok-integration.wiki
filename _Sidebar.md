@@ -1,4 +1,4 @@
-Index
+### Documentation
 
 * [Home](https://github.com/Media-Lounge/magento2-storyblok-integration/wiki)
 * [Installation](https://github.com/Media-Lounge/magento2-storyblok-integration/wiki/Installation)
