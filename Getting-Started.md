@@ -1,0 +1,3 @@
+Before you can start using our module you will need to [create an account in Storyblok](https://www.storyblok.com/), you can start by using their free tier but you will definitely want to upgrade to one of their paid plans if you want to use the more powerful features.
+
+After creating your account make sure to [create a new space](https://app.storyblok.com/#!/me/spaces/new) so you can start configuring the module in the Magento admin area.
