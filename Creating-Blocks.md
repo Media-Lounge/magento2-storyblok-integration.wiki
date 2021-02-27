@@ -25,3 +25,28 @@ Inside this template we have access to the Storyblok fields as part of the block
 ```
 
 > Hint: You can see all the block's available data using `var_dump($block->getData())`
+
+## Creating nested blocks
+
+Sometimes it is useful to nest blocks inside other blocks, eg: we could have a "Gallery" block with a "Title" and "Description" fields, as well as an "Media" field where we could nest "Image" or "Video" blocks.
+
+Storyblok allows us to infinitely nest blocks and our integration module supports this functionality, all we need to do is use the `$block->getChildHtml()` method in the location of our template where we want its child blocks to appear.
+
+```phtml
+<?php /** @var MediaLounge\Storyblok\Block\Container\Element $block */ ?>
+
+<div>
+    <h2><?= $block->getTitle(); ?></h2>
+    <p>
+        <?= $block->getDescription(); ?>
+    </p>
+
+    <?= $block->getChildHtml() ?>
+</div>
+```
+
+There's nothing else to it, now any child component will be rendered inside this block using its own template.
+
+![Nested Blocks](https://user-images.githubusercontent.com/661330/104106960-0e726880-52b1-11eb-819a-73bca2496585.gif)
+
+> Hint: Depending on the situation you might want to avoid nesting components and instead prefer to render them in the parent template. The child blocks are just an array of data still available in the parent template so it is a valid option to do so.
